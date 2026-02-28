@@ -13,7 +13,7 @@ public class DBUtils {
         try {
             String url = "jdbc:mysql://localhost:3306/student_management";
             String user = "root";
-            String pass = "lotaLelo123";   // add password if you set one
+            String pass = "";   // add password if you set one
 
             con = DriverManager.getConnection(url, user, pass);
             stmt = con.createStatement();
@@ -41,5 +41,6 @@ public class DBUtils {
         return rs;
     }
 }
+
 
 
